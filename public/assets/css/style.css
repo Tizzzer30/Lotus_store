@@ -1,0 +1,813 @@
+/* =========================================================
+   LOTUS ELEGANCE — ESTILO PREMIUM BEAUTY & COSMETICS
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   1) VARIABLES DE COLOR Y TIPOGRAFÍA
+   --------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --lotus-bg: #fff7f8;
+  --lotus-bg-soft: #fdecef;
+  --lotus-ivory: #fff9f8;
+  --lotus-cream: #fce8eb;
+  --lotus-sand: #f7dfe2;
+  --lotus-peach: #f9c7d3;
+  --lotus-coral: #f3a7b8;
+  --lotus-lilac: #f2d7e5;
+  --lotus-lime: #f4e0e7;
+  --lotus-gold: #f5d7c1;
+  --lotus-gold-soft: #fbeae3;
+  --lotus-rose: #f2b1c1;
+  --lotus-rose-soft: #f9dde6;
+  --lotus-text: #3a2a32;
+  --lotus-muted: #715d68;
+  --lotus-border: #f3dfe5;
+  --lotus-card: rgba(255, 255, 255, 0.8);
+  --lotus-shadow: 0 26px 60px -38px rgba(76, 45, 58, 0.28);
+  --lotus-overlay: rgba(53, 31, 42, 0.22);
+  --lotus-overlay-strong: rgba(53, 31, 42, 0.42);
+  --lotus-white: #ffffff;
+  --lotus-black-soft: #2d2128;
+  --lotus-success: #7fa58b;
+  --lotus-button: #2c2228;
+
+  --bs-body-font-family: 'Manrope', sans-serif;
+  --bs-body-color: var(--lotus-text);
+  --bs-body-bg: var(--lotus-bg);
+  --bs-border-color: var(--lotus-border);
+  --bs-border-radius: 1.25rem;
+  --bs-link-color: var(--lotus-text);
+  --bs-link-hover-color: var(--lotus-text);
+}
+
+/* ---------------------------------------------------------
+   2) BASE / RESET
+   --------------------------------------------------------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(216, 180, 167, 0.12), transparent 25%),
+    radial-gradient(circle at bottom left, rgba(203, 176, 138, 0.1), transparent 30%),
+    var(--lotus-bg);
+  color: var(--lotus-text);
+  font-family: 'Manrope', sans-serif;
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+p {
+  margin-bottom: 0;
+  color: var(--lotus-muted);
+}
+
+h1, h2, h3, h4, h5, h6,
+.display-1, .display-2, .display-3, .display-4 {
+  font-family: 'Archivo Black', 'Segoe UI', sans-serif;
+  color: var(--lotus-text);
+  letter-spacing: 0.02em;
+  line-height: 0.9;
+  margin: 0;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lotus-muted);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.section-label::before {
+  content: "";
+  width: 38px;
+  height: 1px;
+  background: rgba(112, 103, 96, 0.45);
+  display: inline-block;
+}
+
+.container {
+  max-width: 1220px;
+}
+
+/* ---------------------------------------------------------
+   3) BOTONES
+   --------------------------------------------------------- */
+.btn {
+  border-radius: 999px;
+  padding: 0.9rem 1.5rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.btn:focus,
+.btn:active {
+  box-shadow: none !important;
+}
+
+.btn-lotus {
+  background: linear-gradient(135deg, var(--lotus-rose), var(--lotus-rose-soft)) !important;
+  color: var(--lotus-black-soft) !important;
+  border-color: transparent !important;
+  box-shadow: 0 12px 26px -18px rgba(110, 69, 81, 0.45) !important;
+}
+
+.btn-lotus:hover {
+  background: linear-gradient(135deg, var(--lotus-rose-soft), var(--lotus-rose)) !important;
+  color: var(--lotus-black-soft) !important;
+  transform: translateY(-2px) scale(1.01);
+  box-shadow: 0 16px 30px -20px rgba(110, 69, 81, 0.5) !important;
+}
+
+.btn.btn-lotus,
+.btn-lotus.btn,
+.cta-primary {
+  background: linear-gradient(135deg, var(--lotus-rose), var(--lotus-rose-soft)) !important;
+  color: var(--lotus-black-soft) !important;
+}
+
+.btn.btn-lotus:hover,
+.cta-primary:hover {
+  background: linear-gradient(135deg, var(--lotus-rose-soft), var(--lotus-rose)) !important;
+  color: var(--lotus-black-soft) !important;
+}
+
+.btn-lotus-outline:hover {
+  background: var(--lotus-rose-soft);
+  border-color: var(--lotus-rose);
+  color: var(--lotus-text);
+}
+
+.btn-lotus-outline {
+  background: transparent;
+  border: 1px solid var(--lotus-border);
+  color: var(--lotus-text);
+}
+
+.btn-lotus-outline:hover {
+  background: var(--lotus-text);
+  border-color: var(--lotus-text);
+  color: var(--lotus-white);
+}
+
+.btn-lotus-light {
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: var(--lotus-white);
+  backdrop-filter: blur(10px);
+}
+
+.btn-lotus-light:hover {
+  background: rgba(255, 255, 255, 0.32);
+  color: var(--lotus-white);
+}
+
+/* ---------------------------------------------------------
+   4) NAVBAR
+   --------------------------------------------------------- */
+.navbar-lotus,
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1040;
+  background: rgba(255, 250, 246, 0.22);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(232, 221, 211, 0.25);
+  transition: all 0.3s ease;
+}
+
+.navbar-lotus.scrolled,
+.navbar.scrolled {
+  background: rgba(255, 250, 246, 0.82);
+  border-bottom-color: rgba(232, 221, 211, 0.7);
+  box-shadow: 0 12px 28px -22px rgba(47, 42, 40, 0.18);
+}
+
+.navbar-lotus .navbar-brand,
+.navbar .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--lotus-text);
+  font-size: 0.78rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.navbar-lotus .brand-mark,
+.navbar .brand-mark {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--lotus-rose), var(--lotus-gold));
+  color: var(--lotus-white);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 20px 36px -24px rgba(74, 56, 42, 0.8);
+}
+
+.navbar-lotus .nav-link,
+.navbar .nav-link {
+  position: relative;
+  color: rgba(47, 42, 40, 0.82);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0.8rem 0.8rem !important;
+}
+
+.navbar-lotus .nav-link::after,
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.8rem;
+  right: 0.8rem;
+  bottom: 0.3rem;
+  height: 1px;
+  background: var(--lotus-text);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.navbar-lotus .nav-link:hover::after,
+.navbar .nav-link:hover::after,
+.navbar-lotus .nav-link.active::after,
+.navbar .nav-link.active::after {
+  transform: scaleX(1);
+}
+
+.navbar-lotus .navbar-toggler,
+.navbar .navbar-toggler {
+  border: 1px solid rgba(47, 42, 40, 0.12);
+  border-radius: 14px;
+  padding: 0.5rem 0.7rem;
+}
+
+.navbar-lotus .navbar-toggler-icon,
+.navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(47,42,40,0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ---------------------------------------------------------
+   5) HERO / BANNER
+   --------------------------------------------------------- */
+.hero,
+.catalog-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background:
+    linear-gradient(var(--lotus-overlay), var(--lotus-overlay-strong)),
+    url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+}
+
+.hero::before,
+.catalog-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+  z-index: 0;
+}
+
+.hero__content,
+.catalog-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  text-align: left;
+  color: var(--lotus-white);
+  padding: 6rem 1.5rem 4rem;
+}
+
+.hero__eyebrow,
+.catalog-copy .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 1.1rem;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 999px;
+  padding: 0.5rem 0.85rem;
+}
+
+.hero__eyebrow::before,
+.hero__eyebrow::after,
+.catalog-copy .eyebrow::before,
+.catalog-copy .eyebrow::after {
+  content: "";
+  width: 42px;
+  height: 1px;
+  background: rgba(255,255,255,0.55);
+}
+
+.hero h1,
+.catalog-copy h2,
+.hero h2 {
+  font-size: clamp(4rem, 7vw, 8rem);
+  color: var(--lotus-white);
+  font-weight: 600;
+  line-height: 0.88;
+  letter-spacing: 0.01em;
+  margin-bottom: 1rem;
+}
+
+.hero p,
+.catalog-copy p,
+.promo-banner__content p,
+.split-section__copy p {
+  max-width: 620px;
+  margin: 0 auto;
+  color: rgba(255,255,255,0.82);
+  font-size: 1.04rem;
+  line-height: 1.8;
+}
+
+.hero__actions,
+.catalog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.hero__stats {
+  display: flex;
+  justify-content: center;
+  gap: 2.25rem;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+}
+
+.hero__stat {
+  min-width: 140px;
+  text-align: center;
+}
+
+.hero__stat strong {
+  display: block;
+  color: var(--lotus-white);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.hero__stat span {
+  color: rgba(255,255,255,0.7);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* ---------------------------------------------------------
+   6) SECCIONES EDITORIALES / SPLIT
+   --------------------------------------------------------- */
+.lotus-section,
+.products-block {
+  padding: 7rem 0;
+}
+
+.split-section {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.split-section--reverse .split-section__media {
+  order: 2;
+}
+
+.split-section--reverse .split-section__copy {
+  order: 1;
+}
+
+.split-section__media {
+  position: relative;
+  min-height: 560px;
+  border-radius: 2rem;
+  overflow: hidden;
+  background: #efe3d8;
+  box-shadow: var(--lotus-shadow);
+}
+
+.split-section__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.split-section:hover .split-section__media img {
+  transform: scale(1.04);
+}
+
+.split-section__copy {
+  padding: 1rem 0;
+}
+
+.split-section__copy h2 {
+  font-size: clamp(2.8rem, 4vw, 4.2rem);
+  margin-bottom: 1.25rem;
+  color: var(--lotus-text);
+}
+
+.split-section__copy p {
+  font-size: 1.02rem;
+  line-height: 1.9;
+  color: var(--lotus-muted);
+  margin-bottom: 1.6rem;
+}
+
+.split-section__list {
+  list-style: none;
+  padding: 0;
+  margin: 1.2rem 0 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.split-section__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--lotus-text);
+  font-weight: 600;
+  font-size: 0.96rem;
+}
+
+.split-section__list li::before {
+  content: "✦";
+  color: var(--lotus-gold);
+  font-size: 0.9rem;
+}
+
+/* ---------------------------------------------------------
+   7) PRODUCTOS / CARDS
+   --------------------------------------------------------- */
+.products-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.2rem;
+  flex-wrap: wrap;
+}
+
+.products-header h2 {
+  font-size: clamp(2.8rem, 4vw, 4rem);
+  color: var(--lotus-text);
+}
+
+.product-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.62);
+  border: 1px solid var(--lotus-border);
+  border-radius: 1.6rem;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 18px 42px -34px rgba(47, 42, 40, 0.25);
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 26px 52px -34px rgba(47, 42, 40, 0.28);
+  border-color: rgba(203, 176, 138, 0.5);
+}
+
+.product-card__media {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(216, 180, 167, 0.18), rgba(244, 234, 223, 0.9));
+  aspect-ratio: 4 / 5;
+}
+
+.product-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover .product-card__media img {
+  transform: scale(1.05);
+}
+
+.product-card__badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 2;
+  background: rgba(255,255,255,0.78);
+  border: 1px solid rgba(255,255,255,0.52);
+  color: var(--lotus-text);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.42rem 0.72rem;
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+}
+
+.product-card__body {
+  padding: 1.35rem 1.2rem 1.45rem;
+}
+
+.product-card__category {
+  display: inline-block;
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lotus-muted);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.product-card h3 {
+  font-size: clamp(2rem, 2.4vw, 2.4rem);
+  margin-bottom: 0.65rem;
+}
+
+.product-card p {
+  font-size: 0.92rem;
+  color: var(--lotus-muted);
+  line-height: 1.7;
+  margin-bottom: 1.1rem;
+}
+
+.product-card__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.product-card__price {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--lotus-text);
+}
+
+.product-card .btn {
+  padding: 0.7rem 1rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+}
+
+/* ---------------------------------------------------------
+   8) CTA / BANNER PROMOCIONAL
+   --------------------------------------------------------- */
+.promo-banner {
+  position: relative;
+  background:
+    linear-gradient(135deg, rgba(233, 221, 206, 0.9), rgba(255,255,255,0.75)),
+    url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+  border: 1px solid var(--lotus-border);
+  border-radius: 2rem;
+  padding: 3.2rem 2rem;
+  box-shadow: var(--lotus-shadow);
+  overflow: hidden;
+}
+
+.promo-banner__content {
+  max-width: 540px;
+  position: relative;
+  z-index: 1;
+}
+
+.promo-banner__content h2 {
+  font-size: clamp(2.6rem, 4vw, 4rem);
+  margin-bottom: 1rem;
+  color: var(--lotus-text);
+}
+
+.promo-banner__content p {
+  font-size: 1.02rem;
+  color: var(--lotus-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* ---------------------------------------------------------
+   9) FOOTER
+   --------------------------------------------------------- */
+.footer-lotus {
+  padding-top: 1rem;
+  padding-bottom: 2.5rem;
+}
+
+.footer-lotus__inner {
+  background: rgba(255,255,255,0.42);
+  border: 1px solid var(--lotus-border);
+  border-radius: 1.8rem;
+  padding: 2rem 1.5rem;
+  box-shadow: var(--lotus-shadow);
+}
+
+.footer-lotus__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.footer-lotus__brand .brand-mark {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--lotus-rose), var(--lotus-gold));
+  color: var(--lotus-white);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 600;
+}
+
+.footer-lotus__brand span {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--lotus-muted);
+  font-weight: 700;
+}
+
+.footer-lotus__links,
+.footer-lotus__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.4rem;
+  align-items: center;
+}
+
+.footer-lotus__links a,
+.footer-lotus__meta a,
+.footer-lotus__meta span {
+  color: var(--lotus-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.footer-lotus__links a:hover,
+.footer-lotus__meta a:hover {
+  color: var(--lotus-text);
+}
+
+.footer-lotus__bottom {
+  margin-top: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(232, 221, 211, 0.8);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.footer-lotus__bottom p {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--lotus-muted);
+}
+
+/* ---------------------------------------------------------
+   10) ANIMACIONES / REVEAL
+   --------------------------------------------------------- */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------------------------------------------------------
+   11) RESPONSIVE BOOTSTRAP
+   --------------------------------------------------------- */
+@media (max-width: 991.98px) {
+  .split-section {
+    grid-template-columns: 1fr;
+  }
+
+  .split-section__media {
+    min-height: 470px;
+  }
+
+  .navbar-lotus .nav-link,
+  .navbar .nav-link {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .hero,
+  .catalog-hero {
+    min-height: 88vh;
+  }
+
+  .hero__content,
+  .catalog-copy {
+    padding-top: 5rem;
+  }
+
+  .hero__actions,
+  .catalog-actions {
+    flex-direction: column;
+  }
+
+  .hero__actions .btn,
+  .catalog-actions .btn {
+    width: 100%;
+  }
+
+  .products-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .footer-lotus__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .lotus-section,
+  .products-block {
+    padding: 5rem 0;
+  }
+
+  .hero h1,
+  .catalog-copy h2 {
+    font-size: 3.2rem;
+  }
+
+  .hero__stats {
+    gap: 1.3rem;
+  }
+
+  .split-section__media {
+    min-height: 380px;
+  }
+
+  .promo-banner {
+    padding: 2.2rem 1.2rem;
+  }
+}

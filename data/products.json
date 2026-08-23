@@ -1,0 +1,552 @@
+[
+    {
+        "codigo": "COR-01",
+        "nombre": "Corrector Pro 24H",
+        "descripcion": "Corrector de ojeras de alta cobertura",
+        "precio": 95,
+        "stock": 60,
+        "imagen": "http://localhost/lotus_store/assets/img/products/base1.jpg",
+        "estado": "Disponible",
+        "categoria": "Corrector"
+    },
+    {
+        "codigo": "COR-02",
+        "nombre": "Corrector Ligero Natural",
+        "descripcion": "Fórmula ligera para acabado natural",
+        "precio": 75,
+        "stock": 80,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSVSADMuGN7-HkudBLkObdjYjG6HJ8GrCEHdyWZ_4f9YkJpV4QgYTJqY&s=10",
+        "estado": "Disponible",
+        "categoria": "Corrector"
+    },
+    {
+        "codigo": "COR-03",
+        "nombre": "Corrector Hidratante",
+        "descripcion": "Corrector con agentes hidratantes y SPF",
+        "precio": 120,
+        "stock": 40,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR2zJCWGmE0IhKoPBpMVFBya4WUvNKA-zTeOyoexFao04rPFaxcHPvFVE&s=10",
+        "estado": "Disponible",
+        "categoria": "Corrector"
+    },
+    {
+        "codigo": "COR-04",
+        "nombre": "Corrector Mate Compacto",
+        "descripcion": "Corrector en barra de acabado mate",
+        "precio": 85,
+        "stock": 30,
+        "imagen": "https://i.ebayimg.com/images/g/FUMAAeSw8g5qHIcK/s-l1200.webp",
+        "estado": "Disponible",
+        "categoria": "Corrector"
+    },
+    {
+        "codigo": "COR-05",
+        "nombre": "Corrector Iluminador",
+        "descripcion": "Corrector con pigmentos iluminadores",
+        "precio": 105,
+        "stock": 50,
+        "imagen": "https://www.loreal-paris.es/-/media/project/loreal/brand-sites/oap/emea/es/products/makeup/face-makeup/true-match/true-match-serum-radiant-concealer/packshots/30188228---tono-2r.png",
+        "estado": "Disponible",
+        "categoria": "Corrector"
+    },
+    {
+        "codigo": "POL-01",
+        "nombre": "Polvo Suelto Fijador",
+        "descripcion": "Polvo suelto translúcido para sellar maquillaje",
+        "precio": 65,
+        "stock": 120,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ47x1Ed9wtQqgz7FbvsTpOetegmdD-Eo3rJapbQFVLIWs20DjdXEJB5Fk&s=10",
+        "estado": "Disponible",
+        "categoria": "Polvos sueltos y compactos"
+    },
+    {
+        "codigo": "POL-02",
+        "nombre": "Polvo Compacto Mate",
+        "descripcion": "Polvo compacto con cobertura media",
+        "precio": 85,
+        "stock": 90,
+        "imagen": "https://shopy.com.gt/cdn/shop/files/download_461dc906-34d2-488d-b85a-016c9d558a14.png?v=1747151972",
+        "estado": "Disponible",
+        "categoria": "Polvos sueltos y compactos"
+    },
+    {
+        "codigo": "POL-03",
+        "nombre": "Polvo Mineral Natural",
+        "descripcion": "Polvo mineral para acabado natural",
+        "precio": 110,
+        "stock": 70,
+        "imagen": "https://lucesbeautiful.com/wp-content/uploads/2020/12/IMG_6182.webp",
+        "estado": "Disponible",
+        "categoria": "Polvos sueltos y compactos"
+    },
+    {
+        "codigo": "POL-04",
+        "nombre": "Polvo Matificante",
+        "descripcion": "Control de brillo para piel grasa",
+        "precio": 75,
+        "stock": 100,
+        "imagen": "https://lh4.googleusercontent.com/proxy/g0yoGWTKokyp3xKhoX3bmhq-ua_2d71PYHzJhMSOe6DeLoqcO4bTYXVBRKtfhhFTG1k5TXfu9rtxZy5IgxinJCEAox9Yd2GgXEVL38myXqcWTNihqxQGZ32SQKM1Ej7Z76UivmdHGwwgk5QzPSym",
+        "estado": "Disponible",
+        "categoria": "Polvos sueltos y compactos"
+    },
+    {
+        "codigo": "POL-05",
+        "nombre": "Polvo Iluminador Compacto",
+        "descripcion": "Compacto con partículas sutiles para iluminar",
+        "precio": 130,
+        "stock": 40,
+        "imagen": "https://exoticaonline.mx/18706-large_default/polvo-iluminador-bissu.jpg",
+        "estado": "Disponible",
+        "categoria": "Polvos sueltos y compactos"
+    },
+    {
+        "codigo": "RUB-01",
+        "nombre": "Rubor Colorete Seda",
+        "descripcion": "Rubor en polvo con acabado sedoso",
+        "precio": 95,
+        "stock": 75,
+        "imagen": "https://http2.mlstatic.com/D_Q_NP_2X_965770-CBT114280899318_082026-P.webp",
+        "estado": "Disponible",
+        "categoria": "Rubores"
+    },
+    {
+        "codigo": "RUB-02",
+        "nombre": "Rubor Crema Natural",
+        "descripcion": "Rubor en crema de fácil difuminado",
+        "precio": 110,
+        "stock": 50,
+        "imagen": "https://m.media-amazon.com/images/I/51R3GxDpybL._AC_UF1000,1000_QL80_.jpg",
+        "estado": "Disponible",
+        "categoria": "Rubores"
+    },
+    {
+        "codigo": "RUB-03",
+        "nombre": "Paleta de Rubores",
+        "descripcion": "Paleta con tonos para varios tonos de piel",
+        "precio": 160,
+        "stock": 30,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgwvDtPUD_4F4Bp0jE6g_fMSfajBKHbbHIqdEN_hbrftZKTAxGQzGnszM&s=10",
+        "estado": "Disponible",
+        "categoria": "Rubores"
+    },
+    {
+        "codigo": "RUB-04",
+        "nombre": "Rubor en Stick",
+        "descripcion": "Stick crema para aplicación rápida",
+        "precio": 85,
+        "stock": 60,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFI1nqH-gzhRhCKfqrON_d0EKCm6yYI8EifnMrZigRR9m1jUBKU2idrn0&s=10",
+        "estado": "Disponible",
+        "categoria": "Rubores"
+    },
+    {
+        "codigo": "RUB-05",
+        "nombre": "Rubor Long Lasting",
+        "descripcion": "Fórmula de larga duración resistente al sudor",
+        "precio": 140,
+        "stock": 45,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSym6954vUxGsI31G_pV5jBf10hWZRc2dnS_C090a8AjOFxYFxKg6MeTDoP&s=10",
+        "estado": "Disponible",
+        "categoria": "Rubores"
+    },
+    {
+        "codigo": "BRZ-01",
+        "nombre": "Bronzer Natural",
+        "descripcion": "Bronzer para contornear y dar calidez",
+        "precio": 150,
+        "stock": 55,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAu-x2AI6g9oTzQTeRyzs_raxmoV--Nteoqji5MSCm3_VCMtrqXTtzqDs1&s=10",
+        "estado": "Disponible",
+        "categoria": "Bronzers y contornos"
+    },
+    {
+        "codigo": "BRZ-02",
+        "nombre": "Paleta Contorno Pro",
+        "descripcion": "Paleta con tonos mate para contorno",
+        "precio": 220,
+        "stock": 25,
+        "imagen": "https://m.media-amazon.com/images/I/81MEKSmYfNL.jpg",
+        "estado": "Disponible",
+        "categoria": "Bronzers y contornos"
+    },
+    {
+        "codigo": "BRZ-03",
+        "nombre": "Bronzer Iluminado",
+        "descripcion": "Bronzer con ligero brillo para efecto sano",
+        "precio": 180,
+        "stock": 60,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR30ARC6PV_KCMQuxhrlkboHL8vWHTA4jmjheXwdBNPYomjePzsYmN_Ugw&s=10",
+        "estado": "Disponible",
+        "categoria": "Bronzers y contornos"
+    },
+    {
+        "codigo": "BRZ-04",
+        "nombre": "Crema Contorno",
+        "descripcion": "Crema ligera para contorneado fácil",
+        "precio": 195,
+        "stock": 35,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9eg_dzIc1qMCG1ha5TWce3XugVJtFYSgeKVYwlhythYDKBo4r8vVGoCI&s=10",
+        "estado": "Disponible",
+        "categoria": "Bronzers y contornos"
+    },
+    {
+        "codigo": "BRZ-05",
+        "nombre": "Bronzer en Polvo",
+        "descripcion": "Polvo compacto para acabado natural",
+        "precio": 130,
+        "stock": 80,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmk7eluXLCOTUJuqsUAvwS8FgG4CPSJaY6ep5sVtzuedzbLL4zFFhMiB3s&s=10",
+        "estado": "Disponible",
+        "categoria": "Bronzers y contornos"
+    },
+    {
+        "codigo": "LAB-01",
+        "nombre": "Lipstick Satinado",
+        "descripcion": "Labial con acabado satinado y alta pigmentación",
+        "precio": 90,
+        "stock": 110,
+        "imagen": "https://m.media-amazon.com/images/I/61kWnwhaJEL._AC_UF1000,1000_QL80_.jpg",
+        "estado": "Disponible",
+        "categoria": "Labios"
+    },
+    {
+        "codigo": "LAB-02",
+        "nombre": "Gloss Hidratante",
+        "descripcion": "Brillo labial con efecto hidratante",
+        "precio": 65,
+        "stock": 140,
+        "imagen": "https://recipemakeupgt.com/cdn/shop/files/3c9cab8d-STRAWBERRY-ELF.jpg?v=1753456896&width=780",
+        "estado": "Disponible",
+        "categoria": "Labios"
+    },
+    {
+        "codigo": "LAB-03",
+        "nombre": "Delineador de Labios",
+        "descripcion": "Delineador de larga duración para perfilar",
+        "precio": 55,
+        "stock": 200,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWhqstqP235ibzgp2h-qundXhLkUxURF9M4dhDQswThcR5SnYDG6py22S-&s=10",
+        "estado": "Disponible",
+        "categoria": "Labios"
+    },
+    {
+        "codigo": "LAB-04",
+        "nombre": "Labial Mate Pro",
+        "descripcion": "Labial líquido mate de alta duración",
+        "precio": 120,
+        "stock": 90,
+        "imagen": "https://beautycreationscosmetics.com.mx/cdn/shop/files/bcc-backup-beauty-creations-pr-box-labial-seal-the-deal-mauve-pr-box-de-labios-cosmetics-lsdpr-mauve-292100.jpg?v=1739235343",
+        "estado": "Disponible",
+        "categoria": "Labios"
+    },
+    {
+        "codigo": "LAB-05",
+        "nombre": "Set Labios Mini",
+        "descripcion": "Set con mini labial y gloss para llevar",
+        "precio": 150,
+        "stock": 40,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR67FD83PYxOMrkuOCwBPFqLulaJHySTtSa2WaV4HAlHLcYNNQdnDrtypM&s=10",
+        "estado": "Disponible",
+        "categoria": "Labios"
+    },
+    {
+        "codigo": "OJO-01",
+        "nombre": "Sombra Compacta 3 Tonos",
+        "descripcion": "Sombra compacta con tonos combinables",
+        "precio": 135,
+        "stock": 70,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQby2xoOUDQ9jB1gsSGhZi728UkTW2l1BbgCbmVT7SadHDPfnSAzk5_qvP3&s=10",
+        "estado": "Disponible",
+        "categoria": "Ojos"
+    },
+    {
+        "codigo": "OJO-02",
+        "nombre": "Paleta Smokey Pro",
+        "descripcion": "Paleta para looks intensos y duraderos",
+        "precio": 220,
+        "stock": 35,
+        "imagen": "https://d1flfk77wl2xk4.cloudfront.net/Assets/38/416/L_p0118641638.jpg",
+        "estado": "Disponible",
+        "categoria": "Ojos"
+    },
+    {
+        "codigo": "OJO-03",
+        "nombre": "Delineador Líquido Preciso",
+        "descripcion": "Delineador de punta fina para trazos precisos",
+        "precio": 85,
+        "stock": 150,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsGu-Fa4heu88Btb3P6WWbw8e-A6kwKHo6m_6dA5i-WRQGRG4CPLPKklkK&s=10",
+        "estado": "Disponible",
+        "categoria": "Ojos"
+    },
+    {
+        "codigo": "OJO-04",
+        "nombre": "Máscara Volumen Intenso",
+        "descripcion": "Máscara para mayor volumen y definición",
+        "precio": 140,
+        "stock": 120,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpomAM3qm0nNs3K-mhU28tLyybEHuErwGA15m16OHKYiHK-kN8OxBD8WNd&s=10",
+        "estado": "Disponible",
+        "categoria": "Ojos"
+    },
+    {
+        "codigo": "OJO-05",
+        "nombre": "Sombra Individual",
+        "descripcion": "Sombra individual con pigmento alto",
+        "precio": 60,
+        "stock": 180,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgDXX6NmVEddKOVTKBO4KFQxMH57hoqBPoDOaxHPGFU_XpYWYzLsjQm_A&s=10",
+        "estado": "Disponible",
+        "categoria": "Ojos"
+    },
+    {
+        "codigo": "CEJ-01",
+        "nombre": "Lápiz para Cejas",
+        "descripcion": "Lápiz de precisión para rellenar cejas",
+        "precio": 55,
+        "stock": 160,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEuUrY__AwwqqXkm7N7ZBK5EkOx5X0mKen72sCPgFSFaV9iU_nEO89IJs&s=10",
+        "estado": "Disponible",
+        "categoria": "Cejas"
+    },
+    {
+        "codigo": "CEJ-02",
+        "nombre": "Gel Fijador Cejas",
+        "descripcion": "Gel transparente para mantener forma todo el día",
+        "precio": 75,
+        "stock": 140,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL6qgPBdzwtkM7K_axRMJ71DEpfchgwBQIAzs8UAmPElStiABLIask09xU&s=10",
+        "estado": "Disponible",
+        "categoria": "Cejas"
+    },
+    {
+        "codigo": "CEJ-03",
+        "nombre": "Polvo para Cejas",
+        "descripcion": "Polvo para dar densidad natural a las cejas",
+        "precio": 65,
+        "stock": 110,
+        "imagen": "https://www.alaysaguatemala.com/wp-content/uploads/2021/04/4056201-Polvo-para-cejas.jpg",
+        "estado": "Disponible",
+        "categoria": "Cejas"
+    },
+    {
+        "codigo": "CEJ-04",
+        "nombre": "Kit Cejas Profesional",
+        "descripcion": "Set con cera, polvo y pincel para cejas",
+        "precio": 180,
+        "stock": 30,
+        "imagen": "https://m.media-amazon.com/images/I/71S-0eTvGVL._AC_UF1000,1000_QL80_AIweblab1381794,T1_.jpg",
+        "estado": "Disponible",
+        "categoria": "Cejas"
+    },
+    {
+        "codigo": "CEJ-05",
+        "nombre": "Microblading Temporal",
+        "descripcion": "Tintes temporales para cejas de fácil aplicación",
+        "precio": 210,
+        "stock": 20,
+        "imagen": "https://www.bertaarantave.com/wp-content/uploads/2023/10/cejas_7865555_202305261046541.jpg",
+        "estado": "Disponible",
+        "categoria": "Cejas"
+    },
+    {
+        "codigo": "BRU-01",
+        "nombre": "Brocha Base Pro",
+        "descripcion": "Brocha densa para aplicación de base",
+        "precio": 220,
+        "stock": 65,
+        "imagen": "https://dermatologiaestoril.cl/cdn/shop/files/BASEPRO.webp?v=1759952277&width=900",
+        "estado": "Disponible",
+        "categoria": "Brochas"
+    },
+    {
+        "codigo": "BRU-02",
+        "nombre": "Set Brochas 7 Piezas",
+        "descripcion": "Set completo para rostro y ojos",
+        "precio": 380,
+        "stock": 40,
+        "imagen": "https://http2.mlstatic.com/D_NQ_NP_671139-MLM76822072263_062024-O.webp",
+        "estado": "Disponible",
+        "categoria": "Brochas"
+    },
+    {
+        "codigo": "BRU-03",
+        "nombre": "Esponja Difuminadora",
+        "descripcion": "Esponja para acabado sin líneas",
+        "precio": 60,
+        "stock": 200,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdbF8AI3x6d7rIYxur5vhtn6kpjmrLpAW-tjeyCI0VTQc34WXuYa2Bx3k&s=10",
+        "estado": "Disponible",
+        "categoria": "Brochas"
+    },
+    {
+        "codigo": "BRU-04",
+        "nombre": "Brocha Polvo Grande",
+        "descripcion": "Brocha suave para polvo suelto y compacto",
+        "precio": 150,
+        "stock": 90,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfLAZmjXvIE-0WWO-edvwAeQc_Y-EvmQo8rvWb_9MfxwVPXmbHCX4_iww&s=10",
+        "estado": "Disponible",
+        "categoria": "Brochas"
+    },
+    {
+        "codigo": "BRU-05",
+        "nombre": "Brocha Contorno Angular",
+        "descripcion": "Brocha angular para contornear con precisión",
+        "precio": 175,
+        "stock": 55,
+        "imagen": "https://salonmarket.com.py/userfiles/images/productos/616513763020-pincel-cal-angular.jpg",
+        "estado": "Disponible",
+        "categoria": "Brochas"
+    },
+    {
+        "codigo": "ILU-01",
+        "nombre": "Iluminador en Polvo",
+        "descripcion": "Iluminador para puntos altos del rostro",
+        "precio": 130,
+        "stock": 80,
+        "imagen": "https://static.kemikcdn.com/2026/06/kmersir-SUPRA-COSMETICOS-1200X1200.-500x500.jpg",
+        "estado": "Disponible",
+        "categoria": "Iluminadores"
+    },
+    {
+        "codigo": "ILU-02",
+        "nombre": "Iluminador Líquido",
+        "descripcion": "Iluminador líquido para mezclar con base",
+        "precio": 160,
+        "stock": 45,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTaHNFY2xeTCS_WTX1B58b7ZotWWbiTaCyLfp1oOvujvJ-kCmwd8O0UyQ&s=10",
+        "estado": "Disponible",
+        "categoria": "Iluminadores"
+    },
+    {
+        "codigo": "ILU-03",
+        "nombre": "Stick Iluminador",
+        "descripcion": "Stick cremoso para aplicación puntual",
+        "precio": 120,
+        "stock": 70,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5BvYrP1y8NE3BWlBEMYwe8UHyhyn5EZcpJj6RCa2X4_U0BtTALnSGJ4w&s=10",
+        "estado": "Disponible",
+        "categoria": "Iluminadores"
+    },
+    {
+        "codigo": "ILU-04",
+        "nombre": "Paleta Iluminadores",
+        "descripcion": "Paleta con tonos champagne y dorado",
+        "precio": 240,
+        "stock": 25,
+        "imagen": "https://recipemakeupgt.com/cdn/shop/files/s2882553-main-zoom_18429b00-ad1c-4dc8-a067-0398cf61e7e3.webp?v=1767960274&width=700",
+        "estado": "Disponible",
+        "categoria": "Iluminadores"
+    },
+    {
+        "codigo": "ILU-05",
+        "nombre": "Polvo Iluminador Mini",
+        "descripcion": "Mini polvo para retoques",
+        "precio": 70,
+        "stock": 130,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPSWy1bgaoJ2vaH3pqAm2vjDEokDFDMHLplyxRopExAemWGdh0--RJNPfE&s=10",
+        "estado": "Disponible",
+        "categoria": "Iluminadores"
+    },
+    {
+        "codigo": "PRI-01",
+        "nombre": "Primer Hidratante",
+        "descripcion": "Prebase que hidrata y alisa la piel",
+        "precio": 190,
+        "stock": 60,
+        "imagen": "https://static.kemikcdn.com/2025/07/LLPRIMERELF-1200x1200-1.-500x500.jpg",
+        "estado": "Disponible",
+        "categoria": "Primers"
+    },
+    {
+        "codigo": "PRI-02",
+        "nombre": "Primer Matificante",
+        "descripcion": "Primer para controlar brillo prolongado",
+        "precio": 210,
+        "stock": 55,
+        "imagen": "https://siman.vtexassets.com/arquivos/ids/5240579-800-auto?v=638449029955330000&width=800&height=auto&aspect=true",
+        "estado": "Disponible",
+        "categoria": "Primers"
+    },
+    {
+        "codigo": "PRI-03",
+        "nombre": "Primer Corrector de Poros",
+        "descripcion": "Primer que minimiza poros visibles",
+        "precio": 230,
+        "stock": 35,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH1KhsgvbmXBCqCEiEJ_WK9_Gi0dryIftUT9cS3E61WQ&s",
+        "estado": "Disponible",
+        "categoria": "Primers"
+    },
+    {
+        "codigo": "PRI-04",
+        "nombre": "Primer Iluminador",
+        "descripcion": "Prebase con partículas sutiles para glow",
+        "precio": 250,
+        "stock": 30,
+        "imagen": "https://www.alaysaguatemala.com/wp-content/uploads/2024/12/img_3171.jpeg",
+        "estado": "Disponible",
+        "categoria": "Primers"
+    },
+    {
+        "codigo": "PRI-05",
+        "nombre": "Primer Long Lasting",
+        "descripcion": "Primer de larga duración para maquillaje profesional",
+        "precio": 280,
+        "stock": 20,
+        "imagen": "https://i5.walmartimages.com/asr/901d4268-0f48-4066-855a-18ff1d509813.b0c44f638cd1213729e3aa3ecea372ef.jpeg",
+        "estado": "Disponible",
+        "categoria": "Primers"
+    },
+    {
+        "codigo": "BAS-01",
+        "nombre": "Base Líquida 30ml",
+        "descripcion": "Base líquida con cobertura media y acabado natural",
+        "precio": 320,
+        "stock": 85,
+        "imagen": "https://static.kemikcdn.com/2025/07/SGS-30-ELF-1200x1200-1.-500x500.jpg",
+        "estado": "Disponible",
+        "categoria": "Base"
+    },
+    {
+        "codigo": "BAS-02",
+        "nombre": "Base Matificante Pro",
+        "descripcion": "Base para piel grasa con control de brillo",
+        "precio": 360,
+        "stock": 40,
+        "imagen": "https://www.yanbal.com/medias/20013230-01.jpg?context=bWFzdGVyfGltYWdlc3w3MDQ5MHxpbWFnZS9qcGVnfGFHTmpMMmhtT0M4eE16YzRNRFF4TWpjMk1EQTVOQzh5TURBeE16SXpNRjh3TVM1cWNHY3xlMjFkN2M0NGIwNjU1NThlNjQ4ZmExZjgyYWQyMmMyZmEyZWJiYThlNDIwZjE2YzE5ZWE1N2MxNjU0MTc2MTAz",
+        "estado": "Disponible",
+        "categoria": "Base"
+    },
+    {
+        "codigo": "BAS-03",
+        "nombre": "Base Hidratante SPF",
+        "descripcion": "Base con protección solar y acabado luminoso",
+        "precio": 420,
+        "stock": 50,
+        "imagen": "https://m.media-amazon.com/images/I/71TksxCx+PL.jpg",
+        "estado": "Disponible",
+        "categoria": "Base"
+    },
+    {
+        "codigo": "BAS-04",
+        "nombre": "Base en Polvo Compacta",
+        "descripcion": "Base compacta de cobertura completa",
+        "precio": 210,
+        "stock": 95,
+        "imagen": "https://www.alaysaguatemala.com/wp-content/uploads/2021/04/4057001_cover_1maquillaje-compacto.jpg",
+        "estado": "Disponible",
+        "categoria": "Base"
+    },
+    {
+        "codigo": "BAS-05",
+        "nombre": "Base en Mousse",
+        "descripcion": "Base en mousse de acabado ligero",
+        "precio": 300,
+        "stock": 60,
+        "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6NjMuZzq9C3RT1Z3jZROPHOCrtSFQWSEOC32jduaYFRaVQk-tyvoWGAf0&s=10",
+        "estado": "Disponible",
+        "categoria": "Base"
+    }
+]
